@@ -2,9 +2,9 @@ import { v2 as cloudinary } from "cloudinary";
 
 const Cloudinary = () => {  
   cloudinary.config({
-    cloud_name:"dtennrzvm",
-    api_key: 844181244136361,
-    api_secret: "yQ36z91gzbAgp_0qdz_-wabvYgg",
+    cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+    api_key: process.env.CLOUDINARY_API_KEY,
+    api_secret: process.env.CLOUDINARY_API_SECRET,
   });
 
   console.log("✅ Cloudinary connected successfully");

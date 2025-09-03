@@ -12,7 +12,7 @@ import Cloudinary from "./src/utils/Cloudinary.js";
 const app = express();
 
 app.use(bodyParser.json());
-app.use(cors());
+app.use(cors({ origin: process.env.CORS_ORIGIN || "*" }));
 
 connectDB();
 Cloudinary();
