@@ -12,7 +12,12 @@ import Cloudinary from "./src/utils/Cloudinary.js";
 const app = express();
 
 app.use(bodyParser.json());
-app.use(cors({ origin: process.env.CORS_ORIGIN || "*" }));
+// app.use(cors({ origin: process.env.CORS_ORIGIN || "*" }));
+app.use(cors({
+  origin: process.env.CORS_ORIGIN || "https://job-hunting-frontend.vercel.app",
+  credentials: true,
+}));
+
 
 connectDB();
 Cloudinary();
